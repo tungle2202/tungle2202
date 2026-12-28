@@ -17,4 +17,8 @@
 Check out my repos below. Feel free to use, fork, or blame. Have fun!
 
 ---
-`:wq!`
+<p align="left"><img src="https://img.shields.io/badge/COMMAND-e06c75?style=flat-square&logo=vim&logoColor=white" alt="mode"><img src="https://img.shields.io/badge/main-8957e5?style=flat-square&logo=git&logoColor=white" alt="branch"><img src="https://img.shields.io/badge/README.md-282c34?style=flat-square&logo=markdown&logoColor=white" alt="file"><img src="https://img.shields.io/badge/utf--8-3b4252?style=flat-square" alt="encoding"><img src="https://img.shields.io/badge/unix-4c566a?style=flat-square&logo=linux&logoColor=white" alt="os"><img src="https://img.shields.io/badge/All-61afef?style=flat-square" alt="position"></p>
+
+```vim
+:wq!
+```
