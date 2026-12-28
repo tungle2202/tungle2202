@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="332" height="20" role="img" aria-label="COMMAND | main | README.md | utf-8 | Linux | All">
+  <title>COMMAND | main | README.md | utf-8 | Linux | All</title>
+  <g shape-rendering="crispEdges">
+    <rect x="0" width="78" height="20" fill="#e06c75"/>
+    <rect x="78" width="46" height="20" fill="#8957e5"/>
+    <rect x="124" width="82" height="20" fill="#282c34"/>
+    <rect x="206" width="44" height="20" fill="#3b4252"/>
+    <rect x="250" width="48" height="20" fill="#4c566a"/>
+    <rect x="298" width="34" height="20" fill="#61afef"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="11">
+    <text x="39" y="14" font-weight="600">COMMAND</text>
+    <text x="101" y="14">main</text>
+    <text x="165" y="14">README.md</text>
+    <text x="228" y="14">utf-8</text>
+    <text x="274" y="14">Linux</text>
+    <text x="315" y="14">All</text>
+  </g>
+</svg>
